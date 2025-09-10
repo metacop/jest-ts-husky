@@ -1,0 +1,13 @@
+#!/usr/bin/env sh
+. "$(dirname "$0")/h"
+
+
+echo "🧪 Ejecutando tests antes del push..."
+
+if npm run test:coverage; then
+    echo "✅ Push Exitoso, pasaron todas las pruebas..."
+else
+    echo "❌ Fallo en las pruebas, abortando push."
+    exit 1
+fi
+
