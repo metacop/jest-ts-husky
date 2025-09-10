@@ -6,3 +6,8 @@
 
 
   supertest -> para hacer test a una api
+  husky -> para crear git hooks (pre-commit, pre-push, etc) se ejecuta el npm test antes de hacer commit
+
+  npm install --save-dev husky
+  npm pkg set scripts.prepare="husky install" o agregar en el la parte de scripts prepare:"husky install"
+  npm run prepare
