@@ -1,0 +1,9 @@
+
+echo "🧪 Ejecutando tests antes del commit..."
+
+if npm test; then
+    echo "✅ Commit Exitoso, pasaron todas las pruebas..."
+else
+    echo "❌ Fallo en las pruebas, abortando commit."
+    exit 1
+fi

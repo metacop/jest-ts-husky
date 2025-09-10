@@ -9,8 +9,8 @@
     "dev": "node --loader ts-node/esm src/index.ts",
     "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest",
     "test:watch": "jest --watch",
-    "prepare": "husky install",
-    "test:coverage": "jest --coverage"
+    "test:coverage": "jest --coverage",
+    "prepare": "husky"
   },
   "keywords": [],
   "author": "",
