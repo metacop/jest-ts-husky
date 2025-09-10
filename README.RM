@@ -1,0 +1,8 @@
+"scripts": {
+    "test": "cross-env NODE_OPTIONS=--experimental-vm-modules jest"
+  },
+
+  el cross-env sirve para que funcione en Windows y Linux. si lo haras solo en windows seria set NODE_OPTIONS=--experimental-vm-modules && npx jest
+
+
+  supertest -> para hacer test a una api
